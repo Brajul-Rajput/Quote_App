@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Quote App</string>
+    <string name="william_perk">William Perk</string>
+    <string name="write">“Every day is a new chance to do something good.” “Courage is not the absence of fear but the strength to overcome it.” “You are stronger than you think you are.” “A kind word can brighten someone\'s day.”</string>
+    <string name="share_now">Share Now</string>
+</resources>
